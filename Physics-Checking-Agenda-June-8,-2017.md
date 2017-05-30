@@ -5,8 +5,8 @@
 3. What severity levels should we adopt?
 
    Possibilities:
-   1. `fatal` — can't continue.
-   2. `error` — the data is clearly wrong.
+   1. `fatal` — something really bad happened, can't continue.
+   2. `error` — the data is clearly wrong and there is no unambiguous way to fix it.
    3. `warning` — the data is not perfect, but we can work around it.
 
    Of course, we could adopt any number of levels; adding more than this would perhaps be too much. Most other levels are simply ignored.
