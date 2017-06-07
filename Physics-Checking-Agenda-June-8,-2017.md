@@ -36,7 +36,7 @@
 
 5. Next teleconference July 20, 9:00 AM MDT.
 
-   **Assignments**
+## Assignments
    - Jeremy Conlin will create a wiki page for collecting the list of physics rules.
    - Each institution is responsible for adding their list of physics rules to be checked to the super list.
    - Dave Brown will write up a short introduction of the JUnit format for reporting errors. It shouldn't be comprehensive, but should give us an idea of how it looks and what how we could adopt it.
