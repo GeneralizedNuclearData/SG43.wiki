@@ -36,6 +36,18 @@
 
 5. Next teleconference July 20, 9:00 AM MDT.
 
+## Attendees
+(Sorry if I misspelled anyone's name, or if I forgot someone who was there.)
+1. Jeremy Conlin
+2. Kenichi Tada
+3. Doro Wiarda
+4. Dave Brown
+5. Caleb Mattoon
+6. Fausto Malvagi
+7. Mike Dunn
+8. Cédric Jouanne
+9. Andrew Holcomb
+
 ## Assignments
    - Jeremy Conlin will create a wiki page for collecting the list of physics rules.
    - Each institution is responsible for adding their list of physics rules to be checked to the super list.
