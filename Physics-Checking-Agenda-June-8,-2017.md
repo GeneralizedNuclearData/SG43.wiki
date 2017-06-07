@@ -2,9 +2,12 @@
 
 1. How should list of checks be compiled?
 2. What categories of errors should be used?
-   a. Gamma errors
-   b. Neutron errors
-   c. Energy balance problems
+   1. Cross section errors
+   2. Secondary particle errors
+      1. Multiplicity errors
+      2. Angular and energy distribution errors
+   3. Resonance errors
+
 3. What severity levels should we adopt?
 
    Possibilities:
