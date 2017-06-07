@@ -2,6 +2,9 @@
 
 1. How should list of checks be compiled?
 2. What categories of errors should be used?
+   a. Gamma errors
+   b. Neutron errors
+   c. Energy balance problems
 3. What severity levels should we adopt?
 
    Possibilities:
