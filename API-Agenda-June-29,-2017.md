@@ -20,8 +20,8 @@
 
 # Meetings notes
 
-See
-#[slides](https://github.com/GeneralizedNuclearData/SG43/wiki/attachments/06_29_SG43_telecon.pdf)
+Slides from the telecon are available
+[here](https://github.com/GeneralizedNuclearData/SG43/wiki/attachments/06_29_SG43_telecon.pdf)
 
 Had some audio problems with webex. M. Paris was able to view webex but didn't get audio.
 
