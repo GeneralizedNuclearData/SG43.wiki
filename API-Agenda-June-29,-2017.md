@@ -27,7 +27,7 @@ Had some audio problems with webex. M. Paris was able to view webex but didn't g
 
 Starting with the assumption that first implementation will be in C++. This choice will impact API design.
 
-First topic: start by making a low-level API to abstract away file details,
+1. Start by making a low-level API to abstract away file details,
 so that higher-level stuff isn't tied to a particular type of file (XML, HDF5, etc).
     > General agreement that this is a good idea
     > Also agreement that this low-level API should have an 'empty node' concept.
@@ -48,12 +48,12 @@ so that higher-level stuff isn't tied to a particular type of file (XML, HDF5, e
       to specify?  Preference for now is that the user must specify, may later decide to try supporting
       autodetect.
 
-Second topic: establish some naming conventions and guidelines for API design.
+2. Establish some naming conventions and guidelines for API design.
     > One of the proposals was to use standard prefixes for certain types of variable,
       for instance 'a_' for method arguments and 'm_' for class members. There was some confusion about that,
       Caleb has expanded the example in the slides to illustrate why this may be helpful.
 
-Third topic: starting to fill out initial API details.
+3. Starting to fill out initial API details.
     > Some discussion about whether everything needs to be constructed at once vs. using lazy evaluation
       and only reading in data when needed. However, we decided that decision is better left as an implementation
       detail, not spelled out in the API
@@ -68,15 +68,15 @@ Third topic: starting to fill out initial API details.
 
 ## Attendees
 
-C.M. Mattoon (LLNL)
-F. Malvagi (CEA Saclay)
-D.A. Brown (BNL)
-K. Tada (JAEA)
-M. Paris (LANL)
+* C.M. Mattoon (LLNL)
+* F. Malvagi (CEA Saclay)
+* D.A. Brown (BNL)
+* K. Tada (JAEA)
+* M. Paris (LANL)
 
 ## Assignments
 
-Caleb to organize next meeting, likely the week of July 17 or 24  (will send out Doodle poll for best day).
-Also work on moving API thoughts from slides to more formal document.
-If possible, will have Bret, Doro and others show how they are starting to handle GNDS data at the next meeting.
+* Caleb to organize next meeting, likely the week of July 17 or 24  (will send out Doodle poll for best day).
+* Also work on moving API thoughts from slides to more formal document.
+* If possible, will have Bret, Doro and others show how they are starting to handle GNDS data at the next meeting.
 
