@@ -5,7 +5,7 @@ The overall goal has been broken into two separate parts: first focus on reading
 
 ## Agendas
 
-# [June 29, 2017](Agenda to be posted soon)
+# [June 29, 2017](https://github.com/GeneralizedNuclearData/SG43/wiki/API-Agenda-June-29,-2017)
 
 ## General comments:
 Based on feedback from the kickoff meeting of SG43, the first implementation of the API will be in C++.
