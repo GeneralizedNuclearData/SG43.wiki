@@ -9,7 +9,7 @@ This is a collection of physics rules that should be checked.
 4. Kinematic threshold for threshold reactions
    The kinematic threshold is defined as
    ```
-   Th = -Q (A+A_{projectile})/A
+   Th = -Q (A+A_projectile)/A
    ```
    Where `Q` is the *Q*-value, `A` and `A_n` are the atomic mass numbers for the nucleus and the incident particle (i.e., neutron) respectively.
 5. Do partial cross sections sum to total?
