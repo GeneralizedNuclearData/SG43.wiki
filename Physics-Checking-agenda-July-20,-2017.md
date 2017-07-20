@@ -1,6 +1,10 @@
 # Agenda
 ## Review of Assignments
 1. Wiki updated with initial list of [physics checking rules](https://github.com/GeneralizedNuclearData/SG43/wiki/Physics-Rules)
+
+   > Kenichi and his Japanese colleagues don't use any locally developed checking codes; `CHECKR`, `FIZCON`, `PSYCHE` from [ENDF-6 Checking & Utility Codes](https://www-nds.iaea.org/public/endf/utility/).
+   > Sammy does internal checking. PUFF does some additional checking. The errors that these check for need to be added to the list.
+
 2. [Severity levels](https://github.com/GeneralizedNuclearData/SG43/wiki/Physics-Checking#severity-levels) have been expanded.
    1. `fatal` — something really bad happened; can't continue.
    2. `error` — the data is clearly wrong and there is no unambiguous way to fix it.
@@ -8,11 +12,28 @@
    4. `notice` — not an error condition, but may require additional investigation or special handling
    5. `info` — informational messages; typically given after earlier problem.
 
+   > Levels i--iii should be followed by an informational message to provide additional information.
+   > These levels and definitions adequately span the phase space for our error checking. 
+
 ## Review of Physics Rules
 Please read through the rules before the meeting. We don't want to have to explicitly mention every rule during the meeting; that wouldn't be a good use of our time. Be prepared to talk about:
+
 1. Any issues with current list of rules.
+
+   > There were no issues brought up, but few have had the chance to look through the errors before the meeting. Even fewer have added their own set of errors that their institution looks for.
+
 2. What severity should be issued for each failed check.
+
+   > A lot of the errors can stem from limited precision of ENDF data. This kind of error can probably be adjusted--bumped.
+
 3. Prioritization of current rules.
+   > Need to balance the importance of the error with the simplicity of checking
+    May need to separate the checking into different regions:
+    1. Resolved
+    2. Unresolved
+    3. Fast
+    4. etc.
+    The physics checking may be different for each region. Could have one command that will issue separate sub-commands. 
 
 ## Dave Brown report on JUnit
 ### JUnit 
@@ -65,6 +86,10 @@ The `"WARNING"` value for the `type` attribute on the `failure` node is where ou
 
 See [JUnit XML Format](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_9.5.0/com.ibm.rsar.analysis.codereview.cobol.doc/topics/cac_useresults_junit.html) for specifications.
 
+
+> Need to come up with a standard message for each failed check. That way---if the checking code is compliant---the failure message is known.
+> Leave the body of the nodes for arbitrary messages that can be code dependent; each code/institution can decide what goes in the body. This goes for all the nodes; i.e., the `<testsuites>`, `<testsuite>`, `<testcase>`, and `<failure>` nodes.
+
 ### JUnit Tools
 There are many tools built to make JUnit XML more useful
 - Python:
@@ -73,5 +98,15 @@ There are many tools built to make JUnit XML more useful
 - Jenkins and Hudson CI systems automatically display
 - [junit-viewer](https://www.npmjs.com/package/junit-viewer)
 
+## Attendees
+1. Jeremy Conlin
+2. Doro Wiarda
+3. Kenichi Tada
+
+## Assignments
+- Still need contributions to the list of errors. (Only LANL has contributed at this point.)
+- Jeremy will create a simple example of what a JUnit output may be for our kind of tests
+- Each institution is responsible for providing to Jeremy their prioritized list of rules. 
+
 ## Next Meeting
-Proposed for August 29, 2017 at 9:00 AM MDT.
+August 29, 2017 at 9:00 AM MDT.

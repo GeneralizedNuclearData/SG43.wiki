@@ -3,6 +3,7 @@ This is a collection of physics rules that should be checked.
 
 ## Cross Section Errors
 1. Monotonically increasing energy grid
+   1. Discontinuity with &gt; 2 equivalent energy points.
 2. Strictly positive energy values
 3. No negative cross section values
 4. Strictly positive heating values
