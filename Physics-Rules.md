@@ -9,12 +9,12 @@ This is a collection of physics rules that should be checked.
 4. Kinematic threshold for threshold reactions
    The kinematic threshold is defined as
    ```
-   Th = -Q (A+A_projectile)/A
+   Th = -Q (A+A_n)/A
    ```
    Where `Q` is the *Q*-value, `A` and `A_n` are the atomic mass numbers for the nucleus and the incident particle (i.e., neutron) respectively.
 5. Do partial cross sections sum to total?
 6. Check abnormally large (e.g., &gt; 1E6) or abnormally small (e.g., &le; 1E-6) cross section values.
-   This is a rule that could be parameterized so that something *really* bad is an `error`, whereby something just kind of big would be flagged as a `warning`.
+   This is a rule that could be parameterized so that something *really* bad is an `error`, whereby something just kind of big would be flagged as a `warning`.  It also has to be knowledgeable of charged particle reactions which have a Coulomb barrier.
 
 ## Secondary Distribution Errors
 1. Monotonically increasing energy grid
